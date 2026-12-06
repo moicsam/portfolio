@@ -13,7 +13,7 @@ export const ui = {
 		'nav.engagements': 'Engagements',
 		'home.hero.title': 'Salut, je suis Sam',
 		'home.hero.tagline':
-			"Développeur à Strasbourg, ouvert à un poste en informatique à temps plein immédiatement ou à un stage de 3 mois en 2027.",
+			"Développeur à Strasbourg, recherche un stage de 3 mois à partir de juin 2027 et d'une alternance de deux ans à partir de septembre 2027.",
 		'home.role.developer': 'Développeur',
 		'home.role.rider': 'Cycliste (du quotidien)',
 		'home.role.cook': 'Cuisinier (pour moi-même)',
@@ -99,7 +99,7 @@ export const ui = {
 
 		'home.hero.title': "Hi, I'm Sam",
 		'home.hero.tagline':
-			"Also known as Samuel, I'm a developer currently based in Strasbourg. I'm currently looking for a part-time job in IT starting right away, or a 3-month internship starting in June",
+			"Also known as Samuel, I'm a developer currently based in Strasbourg. I'm currently looking a 3-month internship starting in June 2027 or a work-study contract starting in September 2027",
 		'home.role.developer': 'Developer',
 		'home.role.rider': 'Cyclist (everyday)',
 		'home.role.cook': 'Cook (for myself)',
